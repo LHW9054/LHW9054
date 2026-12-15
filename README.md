@@ -9,6 +9,7 @@ Java / Spring Boot로 웹 애플리케이션을 만들고 있습니다.
 
 | プロジェクト | 内容 / 내용 | 期間 | 技術 |
 |---|---|---|---|
+| [Alfred](https://github.com/LHW9054/alfred-portfolio) | お金・習慣・運動をひとつに（Web・iPhone・Apple Watch・Mac、架空データのデモ付き）<br>돈·습관·운동을 하나로 (웹·아이폰·애플워치·맥, 가짜 데이터 데모) | 2026.11 – 12 | Spring Boot, MySQL, SwiftUI, JavaScript |
 | [勤怠管理システム](https://github.com/LHW9054/kintai-management-system-NextSolution-) | 打刻・集計・休暇承認、4つの権限<br>출퇴근·집계·휴가 승인, 4가지 권한 | 2026.07 – 09 | Spring Boot, JPA, MySQL |
 | [My Day](https://github.com/LHW9054/myday) | やること・習慣・日記、日韓切り替え<br>할 일·습관·일기, 한일 전환 | 2026.11 | Spring Boot, MySQL, JavaScript |
 | [Connect](https://github.com/LHW9054/connect) | 訪問予定・勤怠・承認フローの練習用ポータル<br>방문 일정·근태·승인 흐름 연습용 포털 | 2026.12 | Spring Boot, Spring Security, MySQL |
