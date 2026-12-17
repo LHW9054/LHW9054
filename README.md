@@ -42,6 +42,24 @@ Java / Spring Boot로 웹 애플리케이션을 만들고 있습니다.
 <sub>2026.12 ・ 画面は見本データ ・ <a href="https://lhw9054.github.io/tango/"><b>ブラウザで試す / 써 보기</b></a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/LHW9054/heyai"><img src="assets/heyai.png" width="100%" alt="hey ai の画面"></a>
+<h3><a href="https://github.com/LHW9054/heyai">hey ai</a></h3>
+思いついたことを声で残し、AI への質問文にまとめるアプリ<br>
+떠오른 생각을 말로 남기고 AI 요청문으로 묶는 앱<br><br>
+<code>SwiftUI</code> <code>App Intents</code> <code>JavaScript</code><br>
+<sub>2026.11 – 12</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/LHW9054/yensem"><img src="assets/yensem.png" width="100%" alt="엔셈 yensem の画面"></a>
+<h3><a href="https://github.com/LHW9054/yensem">엔셈 yensem</a></h3>
+日本の生活・旅行のための韓国語の計算機 13 種<br>
+일본 생활·여행 계산기 13개 (한국어)<br><br>
+<code>JavaScript</code> <code>Node.js</code> <code>HTML / CSS</code><br>
+<sub>2026.12</sub>
+</td>
+</tr>
 </table>
 
 ### そのほか / 그 외
@@ -53,6 +71,16 @@ Java / Spring Boot로 웹 애플리케이션을 만들고 있습니다.
 | [Barça Store](https://github.com/LHW9054/MVCTEST) | フレームワークなしで作った EC サイト<br>프레임워크 없이 만든 쇼핑몰 | 2025.03 | JSP / Servlet, PostgreSQL |
 | [MaMoRy](https://github.com/LHW9054/mamory) | レビューサイトの会員登録（制作途中）<br>리뷰 사이트 회원가입 (제작 중) | 2024.11 – 2025.01 | React, Express, MySQL |
 | [BearCamping](https://github.com/LHW9054/yourCamping) | キャンプ場予約（5名、会員機能を担当）<br>캠핑장 예약 (5명, 회원 기능 담당) | 2023.10 – 11 | Spring MVC, MyBatis, Oracle |
+
+## 学習の記録 / 공부 기록
+
+| リポジトリ | 内容 / 내용 |
+|---|---|
+| [Java_Study](https://github.com/LHW9054/Java_Study) | 基礎・オブジェクト指向・コレクション・JDBC<br>기초·객체지향·컬렉션·JDBC |
+| [HTML.Study](https://github.com/LHW9054/HTML.Study) | HTML / CSS / JavaScript |
+| [JSP_STUDY](https://github.com/LHW9054/JSP_STUDY) | JSP / Servlet から MVC パターンまで<br>JSP / Servlet 에서 MVC 패턴까지 |
+| [SPRING_STUDY](https://github.com/LHW9054/SPRING_STUDY) | Spring MVC・MyBatis・Ajax・公共データ API<br>Spring MVC·MyBatis·Ajax·공공 데이터 API |
+| [Python_Study](https://github.com/LHW9054/Python_Study) | 文法とミニゲーム<br>문법과 미니 게임 |
 
 ## Skills
 
