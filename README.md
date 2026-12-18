@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Java / Spring Boot で Web アプリケーションを作っています。JLPT N2、paiza Java A ランク">
+<img src="assets/banner.png" width="100%" alt="Java / Spring Boot で Web アプリケーションを作っています。JLPT N1、paiza Java A ランク">
 
 Java / Spring Boot を中心に Web アプリケーションを作っています。<br>
 Java / Spring Boot로 웹 애플리케이션을 만들고 있습니다.
